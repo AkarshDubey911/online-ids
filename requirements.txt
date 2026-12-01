@@ -1,4 +1,4 @@
-river>=0.21,<0.23
+river
 streamlit>=1.35
 pandas>=2.0
 numpy>=1.24
