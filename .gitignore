@@ -1,0 +1,15 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local datasets may be large or have separate terms of use
+data/
+*.pcap
+
+# Local Streamlit credentials
+.streamlit/secrets.toml
